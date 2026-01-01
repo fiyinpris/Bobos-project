@@ -720,7 +720,7 @@ document.addEventListener("keydown", (e) => {
   emailjs.init("Zjh3-YGuzQVKNSkoO");
 })();
 
-function connectWallet(type) {
+function connectWallett(type) {
   let userMessage = "";
 
   if (type === "recovery") {
